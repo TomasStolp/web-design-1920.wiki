@@ -28,10 +28,20 @@ Studies IT at the HVA, had some delay because she's a busy with the top-class tr
 She likes to read books, but not voice books. Except Harry Potter voice books, because the voices were done by real actors, thus more imaginative.
 
 ### Ignore conventions
-For me to ignore conventions, it was good to have a talk with her. Because we assume things, but in reality they're more often than not false.  
+For me to ignore conventions, it was good to have a talk with her. Because we assume things, but in reality they're more often than not false.
+
 ### Prioritize identity
 From everything I've heared now, I see a spontaneous, ambitious but foremost busy person. Something like a sport scheme is sometimes more important than other times. And far from everything in the schema's is relevant all the time. She doesn't want to consume the schema for hours, she already goes through it once or twice.
+
 ### Add nonsense
+
+## My concept V1
+Larissa has different moments where she would want to "consume" her own schema. She said sometimes with sponsors it's nice to have a larger scope on her schema, a bigger view of the year / month and upcoming events and activities. But when she's busy with training and in her daily life, primarily the date and the activity is very important to her. A location is something she cares a little less about. 
+
+So I was thinking about Google calendar and other calendars a bit, where you can easily switch between a year, month, week and even a day. If I let go of this idea and design Google implemented, and apply the idea of having control over the level of detail / scope on which Larissa want to explore the data, I think that can really save her some time and make it more easy to consume the data / content.
+
+## Feedback I got from Larissa
+* Would be glad to have the control about taking in the data on a macro/micro level. Let's say, on multiple levels.
 
 ## Testing the NS website with a screenreader
 * Testing accesability
