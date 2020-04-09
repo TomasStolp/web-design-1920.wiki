@@ -8,7 +8,9 @@ Before the meeting I started out with looking at the sport schema. It was quite 
 
 So anywway, my first thought was to set up a demo / test. First for myself to understand how to approach data on the web. Would HTML tables suffice? Are there alternatives? How accesible are tables? Any downsides?
 
-I heared some people (including me) already about how awful HTML tables can be in certain contexts. Some heavy experiences, but are they that terrible when used in a way they should be used?
+I heared some people (including me) already about how awful HTML tables can be in certain contexts. Some heavy experiences, but are they that terrible when used in a way they should be used? 
+
+I made a table with a little part of the complete data schema. I put it inside a HTML table, and I just started to navigate around different parts with my keyboard. I did this with my tab key and arrow keys. And along the way I made small improvements like adding a tabindex to a table row, so Larissa doesn't have to go through a whole row of columns, but would be able to go to the next table row. Although alternating the order / flow of the HTML document is not considered the best practice, in this case the content is primarily the table, and I think if used wisely, with caution and with a little more research on alternative approaches, it's completely legitimate and fitting this use case.
 
 Resources:  
 https://webaim.org/techniques/tables/  
@@ -16,8 +18,7 @@ https://www.w3.org/WAI/tutorials/tables/
 
 ## Larissa from the design principles perspective
 ### Study situation
-* She's very ambitious,
-* Does top-class sport in track cycling (Olympic level), but doesn't like the sport itself too much. She loves it more because of the game, the challenge, the fanaticism and to win.
+Larissa is very ambitious. She does top-class sport in track cycling (Olympic level), but doesn't like the sport itself too much. She loves it more because of the game, the challenge, the fanaticism and to win.
 * Studies IT at the HVA, had some delay because she's a busy with the top-class track cycling. So she has a busy life
 * Also a point of contact for accesability related topics at the HVA.
 
