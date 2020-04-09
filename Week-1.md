@@ -18,9 +18,14 @@ https://www.w3.org/WAI/tutorials/tables/
 
 ## Larissa from the design principles perspective
 ### Study situation
-Larissa is very ambitious. She does top-class sport in track cycling (Olympic level), but doesn't like the sport itself too much. She loves it more because of the game, the challenge, the fanaticism and to win.
-* Studies IT at the HVA, had some delay because she's a busy with the top-class track cycling. So she has a busy life
+Larissa is very ambitious. She practises top-class sport in track cycling (Olympic level), but doesn't like the sport itself too much. She loves it more because of the game, the challenge, the fanaticism and to win.
+
+#### Study
+Studies IT at the HVA, had some delay because she's a busy with the top-class track cycling. So she has a busy life
 * Also a point of contact for accesability related topics at the HVA.
+
+#### Hobby's
+She likes to read books, but not voice books. Except Harry Potter voice books, because the voices were done by real actors, thus more imaginative.
 
 ### Ignore conventions
 For me to ignore conventions, it was good to have a talk with her. Because we assume things, but in reality they're more often than not false.  
