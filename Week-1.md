@@ -4,6 +4,9 @@ Our "team" met up with Larissa this week. We're gonna make an exclusive design f
 
 ## Q & A with Larissa
 ## Testing / explaining concepts
+Before the meeting I started out with looking at the sport schema. It was quite chaotic to myself, let alone for Larissa. Activities in the schema didn't really tell me a lot. 
+
+So anywway, my first thought was to set up a demo / test. First for myself to understand how to approach data on the web. Would HTML tables suffice? Are there alternatives? How accesible are tables? Any downsides?
 
 ## Larissa from the design principles perspective
 ### Study situation
