@@ -8,8 +8,10 @@ Before the meeting I started out with looking at the sport schema. It was quite 
 
 So anywway, my first thought was to set up a demo / test. First for myself to understand how to approach data on the web. Would HTML tables suffice? Are there alternatives? How accesible are tables? Any downsides?
 
-Resources:
-https://webaim.org/techniques/tables/
+I heared some people (including me) already about how awful HTML tables can be in certain contexts. Some heavy experiences, but are they that terrible when used in a way they should be used?
+
+Resources:  
+https://webaim.org/techniques/tables/  
 https://www.w3.org/WAI/tutorials/tables/
 
 ## Larissa from the design principles perspective
