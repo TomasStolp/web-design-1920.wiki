@@ -41,6 +41,9 @@ Larissa has different moments where she would want to "consume" her own schema. 
 
 So I was thinking about Google calendar and other calendars a bit, where you can easily switch between a year, month, week and even a day. If I let go of this idea and design Google implemented, and apply the idea of having control over the level of detail / scope on which Larissa want to explore the data, I think that can really save her some time and make it more easy to consume the data / content.
 
+## Q & A with Larissa
+
+
 ## Feedback I got from Larissa
 * Would be glad to have the control about taking in the data on a macro/micro level. Let's say, on multiple levels.
 
