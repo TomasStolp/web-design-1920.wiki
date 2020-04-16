@@ -1,4 +1,11 @@
-Write what I did after the first meeting:
+## What did I do after the first meeting
+First of, I went back to the sport schema's. Checked them out again. Trying to get a better understanding of the actual data. Try to determine which data is most important to her, and how that differs from the given format. Trying to pull apart all the information and kinda prioritize it by relevance within a certain context. 
+
+For instance, Larissa comes off to me as a person, who just wants to know certain things and then switch to action. She doesn't want to get lost in a lot of information and things. She just needs to know what she needs to know, so she can go on with her day and her busy lifestyle. So for instance, she told me that if she talks to sponsors, it's nice to know immediately what's on her agenda for the next half a year for instance. And then big things, like the Olympics or other big events. Doesn't really matter to her and to them that her training starts at 09:30 on a monday at some place. No, what matters to her the most at that moment is that she's participating in the Olympics this summer.
+
+But when she has a regular day, it matters less what's happening the end of the year. She's more interested in what happens today, when today and where today. The activity and the time is most important to her, the location as well, but slightly less.
+
+
 
 How I consumed / took the sport scheme to myself.
 How I'm already lost myself, while I'm able to read.
