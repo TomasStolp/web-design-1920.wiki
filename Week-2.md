@@ -24,8 +24,13 @@ Everyone encounters the web in a different way. But for people with a disability
 
 And well, my assumption was that people who are blind, have their way of navigating with the web by keys, braie, tabs, screenreaders. Well yes they do, but my first mistake / learning goals was that, you're not simply blind or not blind. I had this mental model of like, I don't know.. When you hear someone is blind, I assume easily that he or she can't see anything. But that's far from true. Of course, I'm not that stupid. What I'm trying to say is, also blind people or people who have complications with sight have a very different approach to the web. Just like everyone, like every individual. Because they're no different of course.
 
-So, to come to the point. My way of navigating through the planning (practical wise, not the information itself) was very different from what happened during the test. And you can only find out during tests like this. First of, her screenreader is different than the one I tested on. On top of that, she has her own configuration within the JAWS screenreader. And she is used to a very inaccesible web. T 
+So, to come to the point. My way of navigating through the planning (practical wise, not the information itself) was very different from what happened during the test. And you can only find out during tests like this. First of, her screenreader is different than the one I tested on. On top of that, she has her own configuration within the JAWS screenreader. And she is used to a very inaccesible web. This resulted in a very different experience than I initally intended to give. Because the screenreader read parts which I didn't want it to read and skipped content which I really wanted to push forward. 
 
+I also thought about a way to present more clear, concrete information. Don't let that screenreader read 12 lines of text for a small activity. And I tried to apply this within my prototype. Filter out obsolete words and just go back to the essence of the information and what explicitly it is Larissa wants to know.
+
+And then she started navigating within my and others their prototypes and then a couple of things immediately caught my attention.
+1. The screen reader reads super fast. At least, the way she has it configured. Sometimes I couldn't keep up.
+2. She herself also navigates very fast. She told  me later that that's also because she just wants to take in the whole page at first. Get a little familiar. Like scanning an article before you actually read it. Because she memorizes most of the elements on any website, and usually that's her way to get familiar with any website. So this way she remembers where she is on any page, approximately where she left of and when she revisits a website: how many links there are and where to find what she needs.
 
 * What kinda software she uses
 
