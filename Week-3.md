@@ -10,4 +10,9 @@ I prepared serveral questions / goals for Larissa. So I can follow along and obs
 
 
 ## Trying to see, trying to recognise is a lot of effort
-Larrisa is blind, but can still see some light and shapes when they are really close. But as she told us, it's very intensive and taking a lot of effort. That doesn't sound like a fun activity. Like BJ Fog his 
+Larrisa is blind, but can still see some light and shapes when they are really close. But as she told us, it's very intensive and taking a lot of effort. That doesn't sound like a fun activity. This made me think about the BJ Fogg behavior model. It claims that for behavior to occur, "three elements must converge at the same moment" - (B. J. Fogg, z.d.). Seen below is his model. These elements are motivation, ability and triggers / prompts. 
+
+Now, as I've heared and observed, when Larissa is not able to consume her sport schema because the design is failing, the motivation decreases. While the ability is primarily linked to the accesibility of the design, and that accesibility is lacking here and on the web in general.
+
+![https://github.com/TomasS666/web-design-1920/blob/master/wiki/Fogg%20Behavior%20Model%20Graphic%202019%20(1).jpg](https://github.com/TomasS666/web-design-1920/blob/master/wiki/Fogg%20Behavior%20Model%20Graphic%202019%20(1).jpg)  
+Reference: Fogg, B. J. (z.d.). Fogg Behavior Model [Grafiek]. Geraadpleegd van https://www.behaviormodel.org/
