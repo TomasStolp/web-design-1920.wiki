@@ -43,6 +43,3 @@ For instance, without a screen-reader, the "h" key doesn't navigate through head
 
 ## So what's next? 
 So, I hope in my last iteration, I can enrich the design principles given by Vasilis in the design. Looking at those principles, but of course putting Larissa her needs and goals up front. It's about her.
-
-## And to finish up
-Designs can improve infinitely. But to everything comes an end. And I think I should put some new challenges aside and focus on Larissa .. 
