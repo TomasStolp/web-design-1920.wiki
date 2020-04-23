@@ -47,7 +47,7 @@ So I was thinking about Google calendar and other calendars a bit, where you can
 ## Feedback I got from Larissa
 * Would be glad to have the control about taking in the data on a macro/micro level. Let's say, on multiple levels.
 
-## Testing the NS website with a screenreader
-* Testing accesability
+## Testing the NS website with a screen-reader
+* Testing accesibility
 * Is it more inclusive or exlusively designed? And are there elements which match with Larissa her needs?
 * Was there some nonsense?
