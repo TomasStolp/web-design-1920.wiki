@@ -11,7 +11,9 @@ It lies in details most of the time as well. When you start activity with "Today
 
 
 ### 2. Ignore Conventions
-Put conventions aside where it's not fitting Larissa her needs. I let go of aria attributes for the biggest part, and let introduced more lists with list-items instead of tables, because Larissa personally and with her screen-reader, she is faster by checking out the list-items. Is it a convention? Or a hundred procent semantic? No, but it fits her specific needs and expectations.
+Put conventions aside where it's not fitting Larissa her needs. I let go of aria attributes for the biggest part, and let introduced more lists with list-items instead of tables, because Larissa personally and with her screen-reader, she is faster by checking out the list-items. Is it a convention? Or a hundred procent semantic? No, but it fits her specific needs and expectations. 
+
+In the next paragraph there's more on this ignoring conventions, it overlaps a bit.
 
 ### 3. Prioritise identity
 So, the idea is to ignore conventions, but not all of them. Okay, this might sound vague. But I think of it like this. 
@@ -37,6 +39,16 @@ But whatever I tried, my narrator and JAWS didn't do anything. I installed more 
 
 That other approach was to use the speechSynthesis Window object with JS. I was brainstorming with Ramon and he said, why not do something with more than one voice. And let them engage together.
 
-So I started focussing on that. First I had to find out how to get different voices. You have to retrieve them and then you can put them to use. I got it up and running at some point and I thought, but Larissa will go back to this page twice and then never again because the lady says something funny, but it's all the same forever. So I thought, let's make this a little more dynamic. And I involved the quote API
+So I started focussing on that. First I had to find out how to get different voices. You have to retrieve them and then you can put them to use. I got it up and running at some point and I thought, but Larissa will go back to this page twice and then never again because the lady says something funny, but it's all the same forever. So I thought, let's make this a little more dynamic. And I involved the quote API : https://www.freecodecamp.org/forum/t/free-api-inspirational-quotes-json-with-code-examples/311373
+
+This way I could give Larissa some sort of motivational quote of the day. Better already. But as I said before, the idea of Ramon that some other voice engages would create even more dynamics. So I tried to get the other voice up and running. A voice that would interfere a bit with the voice that was giving Larissa her quote of the day. 
+
+This voice would bring down the intention of the other voice by putting it away as "it's not really motivational now is it". And then the voice would do better according to himself. Which is very debatable of course.
+
+Now I had two voices. Great, but what is the second voice gonna do, other than trying to bring the first one down a bit. I thought that the quotes were a bit serious somehow. So fun but not really fun. So for the second voice I introduced the Joke API. It holds a joke and the clue of the joke. And I let the second speaker tell Larissa that joke.
+
+I tested it with Larissa, and no it's probably not gonna be her favorite hangout everyday. But it amused her a bit and I think that's the goal here. Get out the serious parts and relax a bit within the ongoing focus on the sport schedule. It's something that doesn't have anything to do with the sport schedule. 
+
+For the last iteration I wanted to get more out of it. I wanted to expirement with letting the voices sing and stuff. But that was a disaster. So my finishing touch was to make the quotes and jokes random. Because they weren't at the time of testing.
 
 
