@@ -5,6 +5,6 @@ I thought a lot about the "A Doa of Web Design" article (https://alistapart.com/
 
 I had a plan at the beginning. Of making an upload option for her to put new schema's in, but I can't control which format comes in. 
 
-I had a plan of doing something with aria-live, to manipulate or use the JAWS screen-reader to my advantage and thus for her advantage of presenting the information in a certain manner. Things kinda worked on my laptop with my screen-reader. Even with my instance of JAWS. But once we started a test on the design, I found out it doesn't really work out for her in the way that I wanted.
+I had a plan of doing something with aria-live, to manipulate or use the JAWS screen-reader to my advantage and thus for her advantage of presenting the information in a certain manner. Things kinda worked on my laptop with my screen-reader. Even with my instance of JAWS. But once we started a test on the design, I found out it doesn't really work out for her in the way that I wanted. And so on. 
 
-***And so on. So, involve people as soon as possible in your design process. Design together this way, iterate within the design and test proces, put people in the center of your design. Don't let people adapt to your design, adapt your design to the people.***
+***So, involve people as soon as possible in your design process. Design together this way, iterate within the design and test proces, put people in the center of your design. Don't let people adapt to your design, adapt your design to the people.***
