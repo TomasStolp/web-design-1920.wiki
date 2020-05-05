@@ -29,6 +29,14 @@ So I was thinking about a separate room. A separate page where she can go whenev
 
 So I made this room and called it the most nonsense page ever. The motivation boost machine 2000. Yes I know, it's nonsense. Yet, Larissa was amused I think during the test. And that's important. 
 
-Now I rea
+Now I wanted to do something with speech. Because I don't want to exhaust her. So my first approach was Aria live. Trying to update parts with Javascript for JAWS to notice it and read it.
+
+But that didn't really turn out great. I tried it with JAWS, and there were some problems. So I tried to use it without aria live and alternative attributes. For instance, trying to put the English text of an API Joke into an HTML element and have a language attribute accordingly. People on the web were all like: with a language attribute in place, the screen-reader should detect it and change the language or try to pronounce it. 
+
+But whatever I tried, my narrator and JAWS didn't do anything. I installed more languages, I tried a lot. But it simply didn't work. So I assumed it wouldn't work for Larissa either. Until I found out it actually could work for her, but then I already had another approach which worked better I think.
+
+That other approach was to use the speechSynthesis Window object with JS. I was brainstorming with Ramon and he said, why not do something with more than one voice. And let them engage together.
+
+So I started focussing on that. First I had to find out how to get different voices. You have to retrieve them and then you can put them to use. I got it up and running at some point and I thought, but Larissa will go back to this page twice and then never again because the lady says something funny, but it's all the same forever. So I thought, let's make this a little more dynamic. And I involved the quote API
 
 
