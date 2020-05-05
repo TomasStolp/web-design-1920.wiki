@@ -3,11 +3,15 @@
 
 ## Principles
 ### 1. Study Situation
-* The way Larissa and Larissa alone navigates, thinks, has her own conventions, how she acces the web. What she wants to get out of the web, what her screen-reader (in this case) behaves and how she interacts with content, etc.
+* The way Larissa and Larissa alone navigates, thinks, has her own conventions, how she acces the web. What she wants to get out of the web, what her screen-reader (in this case) behaves and how she interacts with content, etc. I can't control and I shouldn't want to control the way she likes to navigate the web. That's something very specific to her and I shouldn't try to interupt that or block her in that. So I'm gonna let that flow a bit. At first I had custom events in mind with Javascript, but JAWS overwrites the context of the web and keyboard as well. So that's colliding. I'm gonna put that plan aside.
+
+Larissa has the tendency to navigate very fast. She is used to JAWS and the way she navigates the web with a screen-reader just as I am familiar with the way I navigate the web. But when I use the JAWS screen-reader, I don't know all the short-cuts, I don't know her hacks and her short-cuts. I didn't know JAWS in the first place. And I'm not used to hear someone talking to me all the time while I also need to navigate and navigate in a different way. So I'm slow, I experience it differently. But this only occured to me, once we were testing and she just skipped through parts very fast. She interacts and receives the information in another way. Long texts are not really smart all the time. It depends on the context, but Larissa just wants to get straightforward info. 
+
+It lies in details most of the time as well. When you start activity with "Today there is" for instance, I would've thought it's there to make as clear as possible where you are within the document. But when you test, you find Larissa already kinda knows where she is, but then you hear "Today there is" in front of every activity for instance. And at this point, I knew, skip that, we can do this smarter. Larissa would be more interessted in hearing the day number first or just a short title of the activity and will keep on listening if she really want more details.
 
 
 ### 2. Ignore Conventions
-* Put conventions aside where it's not fitting Larissa her needs. I let go of aria attributes for the biggest part, and let introduced more lists with list-items instead of tables, because Larissa personally and with her screen-reader, she is faster by checking out the list-items. Is it a convention? Or a hundred procent semantic? No, but it fits her specific needs and expectations.
+Put conventions aside where it's not fitting Larissa her needs. I let go of aria attributes for the biggest part, and let introduced more lists with list-items instead of tables, because Larissa personally and with her screen-reader, she is faster by checking out the list-items. Is it a convention? Or a hundred procent semantic? No, but it fits her specific needs and expectations.
 
 ### 3. Prioritise identity
 So, the idea is to ignore conventions, but not all of them. Okay, this might sound vague. But I think of it like this. 
@@ -15,5 +19,16 @@ What if you have to fill a bucket of water for someone else. And the convention 
 
 
 ### 4. Add nonsense
-* Relax room
-* Want to put Larissa in control, so no nonsense where it bothers her. But nonsense in place, and a little dynamic nonsense
+Want to put Larissa in control, so no nonsense where it bothers her. But nonsense in place, and a little dynamic nonsense. Nonsense should be fun, it shouldn't be forced in. And Larissa has humor and can enjoy a joke, but her sponsors might not always be into nonsense. And she neither when she's doing something more serious in a context where she just wants to know something, but no nonsense.
+
+I was constantly on a level of ideation where nonsense kinda should play a part within her shema. I started out with making something a little more dynamic. Like a greet which is based on time. Very simple and not really nonsense, but it's a tiny little bit better than the same old same old monotone voice of JAWS. And she can skip it by tabbing anyways.
+
+So, what if I take a step back, and let go of the idea that nonsense can only persist within her sport schedule? What if there's a way to simply make nonsense optional. Make it an escape from her sport schedule. 
+
+So I was thinking about a separate room. A separate page where she can go whenever she wants. And within that room is some nonsense. A place where she doesn't really need to interact to much. Just where she gets a little entertainment, a joke, some motivation. After all, her life is full of action.
+
+So I made this room and called it the most nonsense page ever. The motivation boost machine 2000. Yes I know, it's nonsense. Yet, Larissa was amused I think during the test. And that's important. 
+
+Now I rea
+
+
