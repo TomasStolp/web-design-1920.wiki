@@ -28,22 +28,33 @@ I prepared serveral questions / goals for Larissa. So I can follow along and obs
 ### Goals like:
 You're with sponsors, you want to know a rough view of your next year. 
 
-You want to know what you're going today. 
+You want to know what you're going to do today. 
 
+## Questions afterwards 
 
+Q: What's are your impressions on it in general? 
 
+A: It has improved, I don't really know if you want a list item as well for deeper deeper details. A part with the activity and then some details is good enough. I had to laugh because it's definitely another approach with the motivation boost machine. 
 
+Q: How do you navigate with the I key? Is that a JAWS thing? 
 
-### How did it go?
+A: Yes, you can go through lists and list items like that. 
+
+Q: What did the motivation boost machine made you feel? 
+
+A: It is a win that you came up with something outside the sport schedule. That made me laugh at least. 
+
 
 ### What was going as expected?
+So, the screen reader not reading unnecessary things anymore because I removed a lot of aria-flow to's. So that was good. 
 
-
-### How did she feel?
-
-### Was was unexpected to her or me?
+But the list items were spoken themselves a little too long. Someone the screen reader said something in a really weird manner. Larissa didn't really know whether an ordered or unordered list would have impact. I asked her if she has a preference, she didn't really know, so that was something I could test.
 
 ### If I could reset the test, what would I have done? 
+
+I would've wanted her configuration of JAWS. I asked her, but she and others were also like, it's good the way things go now. 
+If I could've tested that, I could've dived in more into aria live. But then again, I want more voices on the separate page and I want to have more control over what they say. So it's good. 
+
 
 ### How I look towards my last steps in the proces
 I see a lot of people in different teams with very cool interactions. But it seems to me, that Larissa just wants to achieve her goals, check her agenda, and as a very busy person just wants to go on. So I think, the biggest challenge for me was to add nonsense in a way that it doesn't bother her. Nonsense in a way it's fun and making her laugh a moment and relax. But I don't want to force it onto her. 
