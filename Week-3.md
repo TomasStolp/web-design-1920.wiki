@@ -23,10 +23,21 @@ Larissa told us that she actually doesn't really look into her schema alone. Bec
 But, back to Larissa, because this time it's about her and her alone. It's an exclusive design of course. It should be fitted to her needs. And in the next paragraph I'll talk more about the usability test and how I interpreted her needs. 
 
 ## User test
-I prepared serveral questions / goals for Larissa. So I can follow along and observe
+I prepared serveral questions / goals for Larissa. So I can follow along and observe. 
+
+### Goals like:
+You're with sponsors, you want to know a rough view of your next year. 
+
+You want to know what you're going today. 
+
+
+
+
+
 ### How did it go?
 
 ### What was going as expected?
+
 
 ### How did she feel?
 
